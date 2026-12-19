@@ -1,0 +1,26 @@
+name: adloop-remote
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - advertising
+    - google-ads
+    - google-analytics
+    - microsoft-ads
+    - reddit-ads
+    - linkedin-ads
+    - remote
+about:
+  title: AdLoop
+  description: Google Ads, Microsoft Advertising, Reddit Ads, LinkedIn Ads and Google Analytics, with a preview and your approval before every change
+  icon: https://www.google.com/s2/favicons?domain=getadloop.com&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.getadloop.com/mcp
+oauth:
+  - provider: adloop-remote
+    secret: adloop-remote.personal_access_token
+    env: ADLOOP_REMOTE_PERSONAL_ACCESS_TOKEN
